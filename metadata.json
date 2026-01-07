@@ -1,0 +1,5 @@
+{
+  "name": "ArchFlow",
+  "description": "Enterprise-grade AI-assisted architecture analysis and decision support platform. Features hybrid deterministic/AI pipelines, traceable insights, and repository health monitoring.",
+  "requestFramePermissions": []
+}
